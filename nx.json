@@ -1,31 +1,7 @@
 {
-  "$schema": "./node_modules/nx/schemas/nx-schema.json",
-  "targetDefaults": {
-    "build": {
-      "dependsOn": ["^build"],
-      "cache": true
-    },
-    "test": {
-      "cache": true
-    },
-    "lint": {
-      "cache": true
-    }
-  },
-  "affected": {
-    "defaultBase": "main"
-  },
-  "tasksRunnerOptions": {
-    "default": {
-      "runner": "nx/tasks-runners/default",
-      "options": {
-        "cacheableOperations": ["build", "test", "lint"],
-        "parallel": 3
-      }
-    }
-  },
-  "workspaceLayout": {
-    "appsDir": "teams",
-    "libsDir": "shared"
-  }
+  "name": "nx",
+  "version": "1.0.0",
+  "description": "Initialize monorepo with Nx workspace",
+  "generated": true,
+  "timestamp": "2026-04-09T11:42:19Z"
 }

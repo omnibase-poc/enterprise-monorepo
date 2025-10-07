@@ -1,9 +1,15 @@
-# enterprise-monorepo
+# README
 
-"Enterprise unified monorepo with all teams and services"
+**Created**: 2026-04-09
 
-## Structure
+## Overview
 
-This is a monorepo containing all teams and services.
+Initialize monorepo with Nx workspace
 
-See `teams/` directory for individual team workspaces.
+## Description
+
+
+
+## Details
+
+TODO: Add implementation details
