@@ -1,0 +1,10 @@
+# prometheus.yml
+# Add Docker Compose for local development
+# Generated: 2026-04-09
+
+apiVersion: v1
+kind: Config
+metadata:
+  name: prometheus
+spec:
+  # TODO: Add configuration
