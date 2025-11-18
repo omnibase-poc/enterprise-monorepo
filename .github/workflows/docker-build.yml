@@ -1,0 +1,10 @@
+# docker-build.yml
+# Add GitHub Actions CI/CD with Nx affected detection
+# Generated: 2026-04-09
+
+apiVersion: v1
+kind: Config
+metadata:
+  name: docker-build
+spec:
+  # TODO: Add configuration
