@@ -1,0 +1,22 @@
+{
+  "version": "1.0",
+  "projectName": "enterprise-monorepo",
+  "organization": "omnibase-poc",
+  "team": "all",
+  "rules": [
+    ".claude/rules/security.md",
+    ".claude/rules/code-quality.md",
+    ".claude/rules/git-workflow.md"
+  ],
+  "statusline": {
+    "enabled": true,
+    "format": "[enterprise-monorepo] {branch} {status}"
+  },
+  "integrations": {
+    "github": {
+      "enabled": true,
+      "org": "omnibase-poc",
+      "repo": "enterprise-monorepo"
+    }
+  }
+}
