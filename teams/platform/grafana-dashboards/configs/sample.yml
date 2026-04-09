@@ -1,0 +1,4 @@
+# Sample configuration file
+service:
+  name: example-service
+  port: 8080
