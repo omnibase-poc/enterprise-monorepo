@@ -1,0 +1,18 @@
+# Enterprise Monorepo Code Owners
+
+# Team ownership
+/teams/data-platform/       @omnibase-poc/data-platform-team
+/teams/user-services/       @omnibase-poc/backend-engineers
+/teams/business-services/   @omnibase-poc/backend-engineers
+/teams/bff/                 @omnibase-poc/bff-team
+/teams/web-frontend/        @omnibase-poc/frontend-engineers
+/teams/mobile/              @omnibase-poc/mobile-engineers
+/teams/platform/            @omnibase-poc/platform-sre
+
+# Shared code requires multiple approvals
+/shared/                    @omnibase-poc/backend-engineers @omnibase-poc/bff-team
+
+# Root configuration
+/nx.json                    @omnibase-poc/platform-sre
+/package.json               @omnibase-poc/platform-sre
+/Makefile                   @omnibase-poc/platform-sre
