@@ -1,0 +1,10 @@
+# application.yml
+# Add auth-service with JWT authentication
+# Generated: 2026-04-09
+
+apiVersion: v1
+kind: Config
+metadata:
+  name: application
+spec:
+  # TODO: Add configuration
