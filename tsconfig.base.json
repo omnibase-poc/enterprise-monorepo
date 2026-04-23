@@ -1,32 +1,7 @@
 {
-  "compileOnSave": false,
-  "compilerOptions": {
-    "rootDir": ".",
-    "sourceMap": true,
-    "declaration": false,
-    "moduleResolution": "node",
-    "emitDecoratorMetadata": true,
-    "experimentalDecorators": true,
-    "importHelpers": true,
-    "target": "ES2022",
-    "module": "esnext",
-    "lib": ["ES2022", "dom"],
-    "skipLibCheck": true,
-    "skipDefaultLibCheck": true,
-    "strict": true,
-    "noImplicitAny": true,
-    "strictNullChecks": true,
-    "noUnusedLocals": true,
-    "noUnusedParameters": true,
-    "noImplicitReturns": true,
-    "noFallthroughCasesInSwitch": true,
-    "esModuleInterop": true,
-    "forceConsistentCasingInFileNames": true,
-    "baseUrl": ".",
-    "paths": {
-      "@shared/common-utils": ["shared/typescript/common-utils/src/index.ts"],
-      "@shared/domain-models": ["shared/typescript/domain-models/src/index.ts"]
-    }
-  },
-  "exclude": ["node_modules", "tmp", "dist", "build", "target"]
+  "name": "tsconfig.base",
+  "version": "1.0.0",
+  "description": "Initialize monorepo with Nx workspace",
+  "generated": true,
+  "timestamp": "2026-04-09T11:42:19Z"
 }
